@@ -1,0 +1,26 @@
+# Social Media Fetcher Dependencies
+
+# Core scraping libraries
+# Note: snscrape has compatibility issues with Python 3.13+
+# For Python 3.13+, consider using Python 3.11 or 3.12 for X (Twitter) support
+snscrape>=0.6.2.20230320; python_version<"3.13"
+feedparser>=6.0.10
+playwright>=1.40.0
+
+# Pretty terminal output
+rich>=13.0.0
+
+# Alternative Twitter scraping options for Python 3.13+
+# tweepy>=4.14.0  # Official Twitter API (requires API keys)
+# requests>=2.31.0  # For custom scraping solutions
+
+# Optional: Enhanced web scraping (alternative to playwright)
+# selenium>=4.15.0
+
+# Standard library packages (usually included with Python)
+# argparse - built-in
+# json - built-in
+# re - built-in
+# datetime - built-in
+# typing - built-in (Python 3.5+)
+# logging - built-in
